@@ -1,23 +1,53 @@
-h1 { color: #E01919;
+h1 { color: #bf2b54;
      font-family: fantasy;
     text-align: center;
-    background-color: #5AD43F;
     font-size: xx-large;
+    }
+h1:hover {color: ;
+           background-color: #;
 }
-.green { color: #5C941E;
+
+.green { color: #bf2b54;
      font-family: fantasy;
     text-decoration: underline;
     }
-.red {color: #E01919;
+.red {color: #e4507a;
 font-family: fantasy;
+text-decoration: underline;
 }
 
 li {font-family: Arial, Helvetica, sans-serif;}
-body { background-color: #FCFBDC;}
+body { background-color: #f5e9d0 }
 img {text-align: center;}
 
-h1:hover {color: #E01919;
-           background-color: #5c88885E;
+
+header {display: flex;
+      justify-content: space-around; 
+       align-items: center; 
+      background-color: #e7899a;
+      padding: 20px;
+    }
+
+.tacos {width: 400px;
+        height: 250px; ;
+    border-radius: 10%;
+}
+.redes {width:40px ;
+       height: 40px;
+
+    }
+.logotacos{width: 120px; 
+        height: 80px
+        border-radius: 100%;
 }
 
-header {background-color: ;}
+footer {display: flex;
+        justify-content: space-between; 
+        align-items: center; 
+        background-color: #e7899a;
+        padding: 20px;
+    }
+.cactus {width: 200px;
+         height: 200px; 
+
+}

@@ -1,53 +1,269 @@
-h1 { color: #bf2b54;
-     font-family: fantasy;
+@import url('https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@400;700&family=Fascinate+Inline&display=swap');
+
+h1 {
+    color: #950e34;
     text-align: center;
     font-size: xx-large;
-    }
-h1:hover {color: ;
-           background-color: #;
+    font-family: "Fascinate Inline", system-ui;
+    font-weight: 400;
+    font-style: normal;
 }
 
-.green { color: #bf2b54;
-     font-family: fantasy;
+h1:hover { filter: opacity(.5); }
+
+.green {
+    color: #bf2b54;
     text-decoration: underline;
-    }
-.red {color: #e4507a;
-font-family: fantasy;
-text-decoration: underline;
+    font-family: "Cabin Sketch", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }
 
-li {font-family: Arial, Helvetica, sans-serif;}
-body { background-color: #f5e9d0 }
-img {text-align: center;}
+.red {
+    color: #e4507a;
+    text-decoration: underline;
+    font-family: "Cabin Sketch", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
 
+li { font-family: Arial, Helvetica, sans-serif; }
+body { background-color: white; }
+img { text-align: center; }
 
-header {display: flex;
-      justify-content: space-around; 
-       align-items: center; 
-      background-color: #e7899a;
-      padding: 20px;
-    }
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #e7899a;
+    padding: 20px;
+    flex-wrap: wrap;
+}
 
-.tacos {width: 400px;
-        height: 250px; ;
+.tacos {
+    width: 400px;
+    height: 250px;
     border-radius: 10%;
 }
-.redes {width:40px ;
-       height: 40px;
-
-    }
-.logotacos{width: 120px; 
-        height: 80px
-        border-radius: 100%;
+.redes { width: 40px; height: 40px; }
+.logotacos {
+    width: 120px;
+    height: 80px; /* ARREGLADO - faltaba el ; */
+    border-radius: 100%;
 }
 
-footer {display: flex;
-        justify-content: space-between; 
-        align-items: center; 
-        background-color: #e7899a;
-        padding: 20px;
-    }
-.cactus {width: 200px;
-         height: 200px; 
-
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e7899a;
+    padding: 20px;
+    flex-wrap: wrap;
 }
+.cactus { width: 200px; height: 200px; }
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: #950e34;
+    padding: 10px;
+}
+
+butn {
+    color: #8a1033;
+    background-color: #e7899a;
+}
+.recetas { color: #e7899a; }
+.tacos:hover { filter: grayscale(80%); }
+.logotacos:hover { transform: rotateY(180deg); transform-style: preserve-3d; }
+
+.derecha {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    flex: 3;
+    gap: 15px;
+    padding: 15px; /* ARREGLADO - era padding; */
+    background-color: #ffc2cd;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+
+.izquierda {
+    display: flex;
+    flex-direction: column;
+    flex: 7;
+    gap: 15px;
+    padding: 15px;
+    background-color: #ffd6de;
+    border-radius: 20px;
+}
+
+.contenedor {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    max-width: 1100px;
+}
+li { color: #66162d; }
+
+.todo {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.curiosidades {
+    color: #950e34;
+    text-align: center;
+    font-family: "Fascinate Inline", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.carta1 { color: #bf6777; }
+
+body.modo-oscuro { background-color: #1a1a1a; }
+body.modo-oscuro header,
+body.modo-oscuro footer { background-color: #3d0a1a; }
+body.modo-oscuro nav { background-color: #2b0510; }
+body.modo-oscuro li { color: #ffb3c2; }
+body.modo-oscuro .izquierda,
+body.modo-oscuro .derecha { background-color: #4a0e24; }
+
+/* CONTACTO */
+
+.contacto-seccion {
+    text-align: center;
+    padding: 20px;
+    background-color: transparent; /* ARREGLADO - estaba vacío */
+}
+
+.contacto-seccion h1,
+.contacto-seccion h2 {
+    text-align: center;
+}
+
+
+
+
+.contacto-seccion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+
+.cards-contacto {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.carta-contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #bf2b54;
+    color: white;
+    width: 260px;
+    padding: 25px 20px;
+    border-radius: 12px;
+}
+
+.carta-contacto p {
+    color: white;
+}
+
+.carta-contacto img {
+    width: 70px;
+    height: 70px;
+    display: block;
+    margin: 0 auto;
+}
+.button-contacto {
+    background-color: white; /* ARREGLADO - antes era solo # */
+    color: #66162d;
+    text-decoration: none;
+    padding: 8px 25px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.footer-contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.footer-contacto h3,
+.footer-contacto p {
+    margin: 2px 0;
+    text-align: center;
+}
+.tobi { font-family: Arial, Helvetica, sans-serif; }
+h3 { font-family: Arial, Helvetica, sans-serif; }
+a  { font-family: Arial, Helvetica, sans-serif; }
+p  { font-family: Arial, Helvetica, sans-serif; }
+
+.card {
+    background-color: #8a1033;
+}
+
+
+.bobo {  color: #e7899a;
+    background-color: #8a1033;
+} 
+
+.toto { color: #66162d
+  ;}
+
+
+button,
+.button-conntacto,
+.button-volver {
+   
+  background-color: white;
+    color: #66162d;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.contenedor,
+.todo {
+    margin: 0 auto;
+    justify-content: center;
+    max-width: 1100px;
+}
+
+.cacu {  background-color: white;
+    color: #66162d;
+    border: none;
+    border-radius: 25px;
+    padding: 12px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+} 

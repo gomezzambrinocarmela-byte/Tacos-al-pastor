@@ -3,8 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recetas Mexicanas</title>
-<link rel="stylesheet" href="./css/estilos.css">
+  <script>
+      alert("Bienvenidos a la mejor receta mexicana del mundo");
+    </script>
+   
+<title>Recetas Mexicanas</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/estilos.css">
 
 </head>
 <body>
@@ -22,7 +28,9 @@
 
 <br>
  <nav>
-<a target="_blank" href="contactos.html"><button>Contactos</button></a>
+<button onclick="bienvenida()">Modo oscuro</button>
+
+    <a target="_blank" href="contactos.html"><button>Contactos</button></a>
 
 <a class="recetas" target="_blank" href="https://www.paulinacocina.net/tacos-al-pastor-receta-original/28669">Paulina Cocina</a>
 <a class="recetas" target="_blank" href="https://www.cocinaconsabor.com/recetas/receta-autentica-de-tacos-al-pastor">Cocina con sabor</a>
@@ -31,9 +39,10 @@
 
  </nav>
 
+<br>
 
-<div class="contenedor">
 
+<div class="todo">
 <section class="izquierda">
 <div><h2 class="green">Ingredientes para el adobo </h2>
 <ul>
@@ -88,18 +97,77 @@ taquerias en México. Sin el rostizador vertical, también se podría cocinar al
 </section>
 
 
+
+
 <aside class="derecha">
 
 <img class="tacos" src="./imagenes/tacos.jpg" alt="tacos al pastor">
     <h2 class="red">Video tutorial</h2>
 <iframe class="video" src="https://www.youtube.com/embed/VPvBJloi5FU?si=sCYQW8mwhVgBJxne" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <br>
-<h2 class="red"> ¿De dónde es?</h2>
+<h2 class="red"> ¿De dónde son?</h2>
 <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15021766.658414438!2d-113.27581655543455!3d23.191231947562102!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x84043a3b88685353%3A0xed64b4be6b099811!2zTcOpeGljbw!5e0!3m2!1ses-419!2sar!4v1790625647531!5m2!1ses-419!2sar" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
 </aside>
 </div>
 
+<br>
+<h2 class="curiosidades">Curiosidades</h2>  
+<br>
+<section>
+
+    <div class="container">
+<div class="row">
+<div class="carta1 sm:col-12 md:col-6 lg:col-3">
+      <div class="card">
+      <div class="card-header">Tacos al pastor</div>
+      <div class="card-body">
+      <h4 class="card-title">¿Qué son?</h4>
+      <p class="card-text">Los tacos al pastor son tacos de cerdo mexicanos hechos con carne de cerdo en finas lonchas marinadas en chiles secos, especias, vinagre, etc. La carne de cerdo se cocina hasta que esté dorada y ligeramente carbonizada, luego se corta en trozos pequeños y se sirve en tortillas de maíz calientes</p>
+
+    </div>
+    </div>
+
+</div>
+<div class="carta2 sm:col-12 md:col-6 lg:col-3">
+<div class="card">
+  <h5 class="card-header">Tacos al pastor</h5>
+  <div class="card-body">
+    <h4 class="card-title">Historia</h4>
+    <p class="card-text">Los tacos al pastor vienen del shawarma libanés, pero en México lo hicieron suyo: cambiaron el cordero por cerdo con adobo rojo, lo cocinaron en trompo con piña y lo sirvieron en tortilla de maíz.</p>
+    </div>
+</div>
+</div>
+
+<div class="carta3 sm:col-12 md:col-6 lg:col-3">
+<div class="card">
+  <h5 class="card-header">Tacos al pastor</h5>
+  <div class="card-body">
+    <h4 class="card-title">¿Por qué se llaman "al pastor"?</h4>
+    <p class="card-text">El nombre “al pastor” se atribuye precisamente a esa referencia al pastoreo: la imagen del cordero asado en espetón, técnica común en la cultura árabe y también en tradiciones mediterráneas, fue el modelo visual del que partió el trompo mexicano. </p>
+  </div>
+</div></div> 
+
+<div class="carta4 sm:col-12 md:col-6 lg:col-3">
+<div class="card">
+ <div><h5 class="card-header">Tacos al pastor</h5></div>
+  <div class="card-body">
+    <h4 class="card-title"> El dulce de la piña</h4>
+    <p class="card-text">Otra peculiaridad de este delicioso taco, es el sabor dulce o agridulce que agrega el toque de la piña. Este ingrediente es la corona del taco y se desconoce por qué comenzó a  servirse como acompañamiento. No hay ningún dato que permita rastrear quién fue la primera persona en ponerle piña a su taco.
+</p>
+
+</div>
+</div>
+</div>
+
+</div>
+    </div>
+
+
+</section>
+
+
+<br>
 <footer>
 
 <div><img class="cactus"src="./imagenes/cactus.png" alt=""></div>
@@ -115,10 +183,13 @@ taquerias en México. Sin el rostizador vertical, también se podría cocinar al
 
 
 <div class="datos">
-<p>Contacto: 11-1879-4546</p>
-<p>Instagram: recetas_mexicanas</p>
-<p>Twitter: recetasdemexico_</p>
-<p>TikTok: recetas_mexico</p>
+ 
+
+
+    <footer class="footer-contacto">
+     <a target="_blank" href="contactos.html"><button>Contactos</button></a>
+    <button class="btn-contacto" onclick="mostrarContacto()">Ver contacto</button>
+</footer>
 </div>
 
 
@@ -126,5 +197,17 @@ taquerias en México. Sin el rostizador vertical, también se podría cocinar al
 
 </footer>
     
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+
+<script src="./js/script.js"></script>
+
+
+
+<script>
+function mostrarContacto() {
+    alert("Información de la esarrolladora\n\nDesarrollado por: Carmela Gomez Zambrino\nContacto: 11-1879-4546\nInstagram: @recetas_mexicanas\nTwitter: recetasdemexico_\nTikTok: @recetas_mexico");
+}
+</script>
 </body>
 </html>
+
